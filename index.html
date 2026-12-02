@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcade ESET — Hub & Motorsport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado / Navegación principal -->
+  <header class="navbar">
+    <div class="logo">🎮 Arcade ESET</div>
+    <div class="navbar-actions">
+      <button id="btn-sonido" class="btn-secondary" type="button" title="Activar o silenciar sonido">🔊 Sonido: ON</button>
+      <button id="btn-home" class="btn-secondary hidden" type="button">← Volver al Menú</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- MENÚ PRINCIPAL DE SELECCIÓN DE JUEGOS -->
+    <section id="menu-principal" class="game-selection">
+      <h1 class="title">Seleccioná un Juego</h1>
+      <p class="subtitle">Elegí cualquiera de las opciones para empezar a jugar.</p>
+      
+      <div class="cards-grid">
+        <!-- Tarjeta: Rompecabezas -->
+        <div class="card" data-juego="rompecabezas">
+          <div class="card-icon">🧩</div>
+          <h3>Rompecabezas</h3>
+          <p>Ordená las piezas para completar la imagen correctamente.</p>
+          <button class="btn-primary" type="button">Jugar</button>
+        </div>
+
+        <!-- Tarjeta: Básquet -->
+        <div class="card card-featured" data-juego="carrera">
+          <span class="card-badge">1 MIN</span>
+          <div class="card-icon">🏀</div>
+          <h3>Básquet</h3>
+          <p>Deslizá la pelota hacia el aro y sumá la mayor cantidad de puntos en 1 minuto.</p>
+          <button class="btn-primary" type="button">Jugar</button>
+        </div>
+
+        <!-- Tarjeta: Preguntados -->
+        <div class="card" data-juego="preguntados">
+          <div class="card-icon">❓</div>
+          <h3>Preguntados</h3>
+          <p>Respondé las preguntas sobre distintos temas y poné a prueba tu conocimiento.</p>
+          <button class="btn-primary" type="button">Jugar</button>
+        </div>
+
+        <!-- Tarjeta: Memoria -->
+        <div class="card" data-juego="memoria">
+          <div class="card-icon">🃏</div>
+          <h3>Memoria</h3>
+          <p>Volteá las cartas y encontrá las 2 iguales en la menor cantidad de movimientos.</p>
+          <button class="btn-primary" type="button">Jugar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENEDOR DONDE SE CARGA EL JUEGO SELECCIONADO -->
+    <section id="pantalla-juego" class="game-container hidden">
+      <div class="game-header">
+        <h2 id="titulo-juego">Título del Juego</h2>
+        <p id="instrucciones-juego" class="instructions">Instrucciones claras del juego seleccionado.</p>
+      </div>
+      
+      <div id="area-juego" class="game-viewport">
+        <!-- Aquí se renderiza dinámicamente el contenido de cada juego -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
